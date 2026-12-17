@@ -89,6 +89,14 @@ Save it in the git-ignored file `ngc-api-key` (see `ngc-api-key.example`), which
 
 Work in progress. Next step: explore option 1, RHOAI native NIM.
 
+
+## Useful links
+
+* Project Nos, about Galician local language: https://github.com/proxectonos/corpora
+* Project Nos, dataset: https://huggingface.co/datasets/proxectonos/Nos_Celtia-GL
+* https://docs.vllm.ai/en/latest/contributing/model/transcription/
+
+
 ## License
 
 [MIT](LICENSE)
